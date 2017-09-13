@@ -1,1 +1,1 @@
-This was a basic landing page 
+This was a basic landing page and demo application for an off-shoot of 
